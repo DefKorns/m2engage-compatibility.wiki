@@ -1,16 +1,2 @@
-<ul>
-    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki">Home</a>
-        <ul>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Installation">Installation</a></li>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Usage">Usage</a>
-                <ul>
-                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Online:-Usage">Online</a></li>
-                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Offline:-Usage">Offline</a></li>
-                </ul>
-            </li>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings">Settings</a></li>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Theme-per-folder">Theme per Folder</a></li>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ">FAQ</a></li>
-        </ul>
-    </li>
-</ul>
+* [M2engage (MD Genesis mini) Compatibility List](https://github.com/DefKorns/m2engage-compatibility/wiki)
+  * [Licensed Games](https://github.com/DefKorns/m2engage-compatibility/wiki/Licensed)
