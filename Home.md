@@ -3,9 +3,11 @@ This list is meant to be used as a reference, it is by no means an official docu
 This is a breakdown of templates we use for this list. Please keep tables and sections clean. By default, each section is encased in a div tag so that it is collapsible.
 | Effect |      Description      |
 | --- | --- |
-| col 1 is |  	The Game works perfect without any noticeable errors. It works exactly like when you play it on real hardware. |
-| col 2 is |    The Game has some small issues like small flickering, frame drops or glitching graphics. But the Game itself works fine and you are able to complete the Game successfully without any huge disadvantages for your in-game-progress.   |
-| col 3 is | Playable, but a horrible experience. |
+| ![Working](https://github.com/DefKorns/m2engage-compatibility/blob/master/fx_work.png) |  	The Game works perfect without any noticeable errors. |
+| ![Minor Issues](https://github.com/DefKorns/m2engage-compatibility/blob/master/fx_minor.png) |    The Game has some small issues like small flickering, frame drops or glitching graphics.   |
+| ![Major Issues](https://github.com/DefKorns/m2engage-compatibility/blob/master/fx_major.png) | Playable, but a horrible experience. |
+| ![Unplayable](https://github.com/DefKorns/m2engage-compatibility/blob/master/fx_unplayable.png) | Game crashes or doesn't load at all. |
+| ![Patch Required](https://github.com/DefKorns/m2engage-compatibility/blob/master/fx_patch.png) | A patch is required. Most patches are included on hakchi and project lunar|
 
 ## Licensed
 Officially Licensed by Sega for use on the Mega Drive/Genesis. These roms are actual titles that were available in an official capacity.
