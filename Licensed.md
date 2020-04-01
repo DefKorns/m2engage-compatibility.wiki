@@ -1,4 +1,8 @@
 Officially Licensed by Sega for use on the Mega Drive/Genesis. These roms are actual titles that were available in an official capacity.
+
+<details>
+  <summary>#</summary>
+  
 | Name | Region | Version | CRC32 | Status | Notes |
 | --- | :-------------: | :-------------: | :-------------: | :-------------: | --- |
 | 007 Shitou - The Duel | ![Japan](https://github.com/DefKorns/m2engage-compatibility/blob/master/24px-Japan.png) | - | AEB4B262 | {{playable}} | - |
@@ -19,3 +23,4 @@ Officially Licensed by Sega for use on the Mega Drive/Genesis. These roms are ac
 | 688 Attack Sub | ![U.S.A.](https://github.com/DefKorns/m2engage-compatibility/blob/master/24px-United_States.png) ![Europe](https://github.com/DefKorns/m2engage-compatibility/blob/master/24px-Europe.png) | h3C | 3994BB11 | {{playable}} | Force USA (NTSC) |
 | 777 Casino | ![China](https://github.com/DefKorns/m2engage-compatibility/blob/master/24px-China.png) | h1C | F14D3F2E | {{unplayable}} | Seems to be missing the On-screen player character entirely |
 | 777 Casino | ![China](https://github.com/DefKorns/m2engage-compatibility/blob/master/24px-China.png) | h2C | 74B17EAF | {{unplayable}} | Seems to be missing the On-screen player character entirely |
+</details>
