@@ -1,4 +1,3 @@
-= Licensed =
 Officially Licensed by Sega for use on the Mega Drive/Genesis. These roms are actual titles that were available in an official capacity.
 <div  id="mw-customcollapsible-0" class="mw-collapsible mw-collapsed">
 {{Compact ToC |name=Jump to Section |letters=yes |center=yes |top=no}}
